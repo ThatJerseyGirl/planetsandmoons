@@ -1,0 +1,91 @@
+/* basic formatting - nothing to change here at any breakpoint */
+:root {
+  --radius: 5px;
+  --purple: purple;
+  --hotpink: hotpink;
+}
+
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+body {
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0px;
+}
+img {
+  max-width: 100%;
+  border-radius: var(--radius);
+}
+.card {
+  border: 1px solid var(--purple);
+  border-radius: var(--radius);
+  padding: 0 0.5rem;
+}
+.button {
+  background-color: var(--hotpink);
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  color: white;
+  text-decoration: none;
+  font-size: 0.8rem;
+  border: solid black 2px;
+}
+.button:hover {
+  background-color: var(--purple);
+}
+
+header {
+  background-color: var(--hotpink);
+  text-align: center;
+ margin: 0px;
+  padding-bottom: 1rem;
+}
+h1 { 
+padding: 1rem;
+  margin: 0px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+nav a {
+  color: var(--purple);
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: var(--hotpink);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.feature {
+  grid-column: 1/4;
+}
+
+@media (min-width: 550px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 850px) {
+  .cards {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
